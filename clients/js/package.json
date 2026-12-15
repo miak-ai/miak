@@ -30,8 +30,8 @@
   "main": "./index.js",
   "name": "@miak-ai/miak",
   "repository": {
-    "type": "url",
-    "url": "https://miak.ai"
+    "type": "git",
+        "url": "git+https://github.com/miak-ai/miak.git"
   },
   "scripts": {
     "test": "node --check index.js && node examples/smoke.js"
