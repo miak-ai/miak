@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "miak"
-version = "0.1.0"
+version = "0.1.1"
 description = "GPU compute for AI agents, with a public receipt for every job. Built on Hedera."
 readme = "README.md"
 license = { text = "MIT" }
