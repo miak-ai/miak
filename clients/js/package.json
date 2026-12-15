@@ -28,7 +28,7 @@
   ],
   "license": "MIT",
   "main": "./index.js",
-  "name": "miak",
+  "name": "@miak-ai/miak",
   "repository": {
     "type": "url",
     "url": "https://miak.ai"
