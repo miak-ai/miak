@@ -15,7 +15,7 @@ transaction id back.
 ## Install
 
 ```sh
-pip install miak
+pip install miak-ai
 ```
 
 Requires Python 3.9+. The only runtime dependency is `httpx`.
