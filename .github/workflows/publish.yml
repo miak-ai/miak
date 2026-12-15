@@ -21,6 +21,6 @@ jobs:
           registry-url: https://registry.npmjs.org
       - name: Update npm to latest
         run: npm install -g npm@latest
-      - name: Publish
+      - name: Stage publish
         working-directory: clients/js
-        run: npm publish --provenance --access public
+        run: npm stage publish --provenance --access public
