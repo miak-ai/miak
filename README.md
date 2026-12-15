@@ -2,6 +2,8 @@
 
 GPU compute for AI agents, with a public receipt for every job. Built on Hedera.
 
+[![Miak on x402-list](https://x402-list.com/badge/miak.svg)](https://x402-list.com/services/miak?utm_source=badge&utm_medium=referral&utm_campaign=embed)
+
 Miak sells GPU time to AI agents. An agent gets a firm quote, pays from its own wallet, submits a container job, and receives the result plus a public, fingerprinted receipt anchored to a Hedera Consensus Service topic. There is no account, no API key, and no human checkout: discovery, quoting, payment, and delivery are all machine-readable.
 
 - Site: https://miak.ai
