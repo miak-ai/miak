@@ -15,13 +15,13 @@ transaction id back.
 ## Install
 
 ```sh
-npm install miak
+npm install @miak-ai/miak
 ```
 
 ## Usage
 
 ```js
-import { MiakClient, MiakError, mcpConfig } from "miak";
+import { MiakClient, MiakError, mcpConfig } from "@miak-ai/miak";
 
 const client = new MiakClient(); // baseUrl defaults to https://miak.ai
 
