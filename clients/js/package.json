@@ -1,0 +1,42 @@
+{
+  "author": "Miak",
+  "description": "GPU compute for AI agents, with a public receipt for every job. Built on Hedera.",
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://miak.ai",
+  "keywords": [
+    "gpu",
+    "compute",
+    "ai-agents",
+    "hedera",
+    "x402",
+    "mcp"
+  ],
+  "license": "MIT",
+  "main": "./index.js",
+  "name": "miak",
+  "repository": {
+    "type": "url",
+    "url": "https://miak.ai"
+  },
+  "scripts": {
+    "test": "node --check index.js && node examples/smoke.js"
+  },
+  "type": "module",
+  "types": "./index.d.ts",
+  "version": "0.1.0"
+}
