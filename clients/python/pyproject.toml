@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "miak"
+version = "0.1.0"
+description = "GPU compute for AI agents, with a public receipt for every job. Built on Hedera."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Miak" }]
+requires-python = ">=3.9"
+dependencies = ["httpx>=0.24"]
+keywords = ["gpu", "compute", "ai-agents", "hedera", "x402", "mcp"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://miak.ai"
+Documentation = "https://miak.ai/llms.txt"
+
+[tool.setuptools.packages.find]
+where = ["src"]
