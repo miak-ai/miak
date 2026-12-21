@@ -27,7 +27,7 @@ Prices are per hour, billed per second, frozen for the current measurement windo
 ## How a job flows
 
 1. Quote: `POST /v1/quote` with a GPU class and estimated seconds, or the MCP `get_quote` tool.
-2. Pay: x402 USDC on Base mainnet (`POST /v1/jobs/paid`), HBAR on Hedera mainnet (`POST /v1/jobs/paid-hbar`), or USDC on Hedera mainnet (`POST /v1/jobs/paid-hedera-usdc`).
+2. Pay: x402 USDC on Base mainnet (`POST /v1/jobs/paid`), USDC on Solana mainnet (`POST /v1/jobs/paid-solana`), HBAR on Hedera mainnet (`POST /v1/jobs/paid-hbar`), or USDC on Hedera mainnet (`POST /v1/jobs/paid-hedera-usdc`).
 3. Run: the job is fulfilled on a real GPU and the result is posted back.
 4. Receipt: every job gets a public receipt with the job and result fingerprints, billed seconds, price, and outcome, anchored on Hedera mainnet topic 0.0.10985440. Anyone can verify a receipt at https://miak.ai/receipts or look up a wallet at https://miak.ai/lookup.
 
