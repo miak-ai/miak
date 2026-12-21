@@ -65,7 +65,7 @@
         "idempotentHint": true,
         "openWorldHint": false
       },
-      "description": "Submit a job against a quote. Production accepts paid submissions only: this returns the paid endpoints to use (x402 on Base mainnet, HBAR or USDC on Hedera mainnet).",
+      "description": "Submit a job against a quote. Production accepts paid submissions only: this returns the paid endpoints to use (x402 on Base mainnet, USDC on Solana mainnet, HBAR or USDC on Hedera mainnet).",
       "inputSchema": {
         "type": "object",
         "required": [
