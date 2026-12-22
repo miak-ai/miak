@@ -65,7 +65,7 @@
         "idempotentHint": true,
         "openWorldHint": false
       },
-      "description": "Submit a job against a quote. Production accepts paid submissions only: this returns the paid endpoints to use (x402 on Base mainnet, USDC on Solana mainnet, HBAR or USDC on Hedera mainnet).",
+      "description": "Submit a job against a quote. Production accepts paid submissions only: this returns the paid endpoints to use (x402 on Base mainnet, USDC on Solana mainnet, USDC on Polygon mainnet, USDC on Arbitrum mainnet, HBAR or USDC on Hedera mainnet). Paid verification levels L1 (spot check) and L2 (duplicate execution) are available for checkable jobs.",
       "inputSchema": {
         "type": "object",
         "required": [
