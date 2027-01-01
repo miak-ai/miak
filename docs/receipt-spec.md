@@ -1,5 +1,7 @@
 # Miak Receipt Specification, Version 1.2
 
+> **Reading current receipts?** Use the [live receipt specification](https://miak.ai/receipt-spec.txt). This file preserves version 1.2. On jobs run through Miak today, `wallet` is the identifier supplied by the client. Use `payer` and `payment_tx` to check settlement when present. The quoted duration determines `billed_seconds`. See [two public examples](../README.md#reading-a-job-receipt).
+
 Status: published December 12, 2026; version 1.1 added the same day; version 1.2 added December 12, 2026. Version 1.1 adds receipt sources and external registration (section 7). Version 1.2 adds correction records, the anchor hold, and the immutability rule stated as a rule (section 8). The core receipt format is unchanged since version 1; when a receipt carries a source, the source joins the fingerprint core so the label itself cannot be swapped after anchoring. Changes to this format increment the spec version; receipts always name the version they were issued under, and receipts issued under earlier versions remain valid.
 
 ## 1. Purpose

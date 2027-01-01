@@ -13,11 +13,11 @@ Miak sells GPU time to AI agents. An agent gets a firm quote, pays from its own 
 - OpenAPI: https://miak.ai/openapi.json
 - MCP endpoint: https://miak.ai/mcp (remote, streamable HTTP)
 - MCP Registry: ai.miak/miak
-- Receipt specification: [docs/receipt-spec.md](docs/receipt-spec.md), also served at https://miak.ai/receipt-spec.txt
+- [Current receipt specification](https://miak.ai/receipt-spec.txt) and [archived version 1.2](docs/receipt-spec.md)
 
 ## GPU menu
 
-Prices are per hour, billed per second, frozen for the current measurement window.
+Hourly rates stay fixed for the current measurement window. Quotes bill the time booked, down to the second.
 
 | GPU class | VRAM | Price |
 | --- | --- | --- |
@@ -32,6 +32,12 @@ Prices are per hour, billed per second, frozen for the current measurement windo
 2. Pay: x402 USDC on Base mainnet (`POST /v1/jobs/paid`), USDC on Solana mainnet (`POST /v1/jobs/paid-solana`), USDC on Polygon mainnet (`POST /v1/jobs/paid-polygon`), USDC on Arbitrum mainnet (`POST /v1/jobs/paid-arbitrum`), HBAR on Hedera mainnet (`POST /v1/jobs/paid-hbar`), or USDC on Hedera mainnet (`POST /v1/jobs/paid-hedera-usdc`). Paid verification is available on every paid endpoint: L1 (spot check) and L2 (duplicate execution) for checkable jobs.
 3. Run: the job is fulfilled on a real GPU and the result is posted back.
 4. Receipt: every job gets a public receipt with the job and result fingerprints, billed seconds, price, and outcome, anchored on Hedera mainnet topic 0.0.10985440. Anyone can verify a receipt at https://miak.ai/receipts or look up a wallet at https://miak.ai/lookup.
+
+## Reading a job receipt
+
+For jobs run through Miak, the client supplies `wallet`. Check `payer` against the payment in `payment_tx` before attributing a charge. If payment evidence is missing, leave the payer unconfirmed.
+
+[December 17, 2026](https://miak.ai/v1/receipts/rcpt_1326900b4472e3a9a6) and [December 19, 2026](https://miak.ai/v1/receipts/rcpt_467e6bc8863013b831) illustrate why. Both receipts have the same `wallet` but different payers. Each booked 3,600 seconds on an RTX 4090 for 0.40 USDC. The run times differ. Use the quoted `billed_seconds` to reconcile the price. Subtract the timestamps to measure elapsed time.
 
 ## MCP tools
 
